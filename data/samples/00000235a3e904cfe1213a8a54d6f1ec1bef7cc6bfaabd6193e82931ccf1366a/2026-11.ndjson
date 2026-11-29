@@ -3258,3 +3258,4 @@
 {"t":1795968672,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"6800a7d7c3bca650abba8ed22cefc87b497800caca7ea8323e32b6740cab3d2a","seq":52156}
 {"t":1795979715,"state":"red","status":"down","lag":12,"reasons":["lnd_sync","relays","block_lag","maintenance"],"event":"f177a5529524a42fbf26293a0c19099031cbbfbdb1434246d83ababcb2f14d8a","seq":52305}
 {"t":1795980324,"state":"red","status":"down","lag":13,"reasons":["lnd_sync","relays","block_lag","maintenance"],"event":"3bc323af65eee09ec0d14010953a7e67cd9dabe92749b996232a1ff763ee2985","seq":52313}
+{"t":1795980932,"state":"red","status":"down","lag":15,"reasons":["lnd_sync","relays","block_lag","maintenance"],"event":"f4ad560877eabd146666030b2efd43dc2868c7834a31439dbdce58f19a756a0f","seq":52321}
