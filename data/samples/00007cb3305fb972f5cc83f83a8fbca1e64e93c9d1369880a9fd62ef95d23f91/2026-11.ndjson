@@ -3245,3 +3245,4 @@
 {"t":1795960766,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"b7165bcbc4b37f61f39adf8fea4dc784025a4ba64710b4b6621938eb88816556","seq":51606}
 {"t":1795961374,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"69375010aa2f0dd1247943319329023f936e75d9f77cdcf7df04fd90f0eb319c","seq":51614}
 {"t":1795961982,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"e7018d1d6bb2bf56c9b9b66df534bf1e95289c2cd68e12748e597833313d5507","seq":51622}
+{"t":1795962590,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"ae0de2c587700d3a43c5c723aed8753359e1cc24b5ac1c4435b23f448d261060","seq":51630}
