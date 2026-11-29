@@ -3260,3 +3260,4 @@
 {"t":1795980324,"state":"red","status":"down","lag":13,"reasons":["lnd_sync","relays","block_lag","maintenance"],"event":"3bc323af65eee09ec0d14010953a7e67cd9dabe92749b996232a1ff763ee2985","seq":52313}
 {"t":1795980932,"state":"red","status":"down","lag":15,"reasons":["lnd_sync","relays","block_lag","maintenance"],"event":"f4ad560877eabd146666030b2efd43dc2868c7834a31439dbdce58f19a756a0f","seq":52321}
 {"t":1795981540,"state":"red","status":"down","lag":15,"reasons":["lnd_sync","relays","block_lag","maintenance"],"event":"bf1a2422e46b704be109674778a8bd97a7375201ae7353bee9939ed890ada229","seq":52330}
+{"t":1795982147,"state":"red","status":"down","lag":15,"reasons":["lnd_sync","relays","block_lag","maintenance"],"event":"a83e7caf9f41a263388515a255d933cbfa67c5dc5bc955a2f61c1f7647968cf9","seq":52338}
