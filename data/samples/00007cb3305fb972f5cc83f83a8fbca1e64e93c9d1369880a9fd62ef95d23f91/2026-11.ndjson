@@ -3198,3 +3198,4 @@
 {"t":1795923156,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"18a388716793965c5c00621d85374af53a81c554fe602c97e8700b5edde6e24d","seq":51104}
 {"t":1795923764,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"aa97624fb23d6c07e7600e5547f110f3da394832bd189931b6c1f5e2b12c9a91","seq":51112}
 {"t":1795924371,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"4f50ab1040088497841478a0038f2710a8afd8227bf9c2361f8d6e0512bee26d","seq":51120}
+{"t":1795924979,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"c8de2ce58494e643848a5491459df9ce4f02bc5d957295c719c9a30103ba175a","seq":51128}
