@@ -3308,3 +3308,4 @@
 {"t":1796010450,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"d43ab9f81689f1e4c7fee71f24914d3b8d7ce13ee028af976d4b0f4a974536b2","seq":52054}
 {"t":1796011058,"state":"yellow","status":"degraded","lag":0,"reasons":["payouts","relays"],"event":"294753ac6747ded1a89fd3befd3e783eec97f9a4e593bb566ed49b7769ef857e","seq":52062}
 {"t":1796011666,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"004dc0699bb35fb215b06a8b6c3a876007330a150f2c5424ddaebf39ab6636e8","seq":52070}
+{"t":1796012273,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"794c70a8b4a5509c04c260781784b6deea33a16005c597c5394061aa8ac8d247","seq":52078}
