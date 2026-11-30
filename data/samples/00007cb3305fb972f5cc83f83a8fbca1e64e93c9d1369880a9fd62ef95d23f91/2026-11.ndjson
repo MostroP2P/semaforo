@@ -3345,3 +3345,4 @@
 {"t":1796048452,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"560afb4a01780c8f4ee8d37011b84ecbe560089cde26c76f5ea52b5909815ad7","seq":52775}
 {"t":1796049059,"state":"yellow","status":"degraded","lag":-1,"reasons":["relays"],"event":"89410d700516b1dcd5c2922ff57a4ad62534d34427527ada41088c88844a7750","seq":52783}
 {"t":1796049667,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"eafd0c8e94590ba13008ae66b7b506f07ff2fdaf4b49c518cb0639f462b1e6e9","seq":52791}
+{"t":1796050274,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"baf3cc1ed097e8585443154cded80b9dc1a2f290bf6d84adba1b7a899b0a0803","seq":52799}
