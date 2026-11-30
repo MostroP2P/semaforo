@@ -3339,3 +3339,4 @@
 {"t":1796044805,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"ba2d06f66c7c3aca6313fd644fc711d940953cbb8f6c011d76fa62add38cb8a4","seq":52512}
 {"t":1796045413,"state":"yellow","status":"degraded","lag":-1,"reasons":["relays"],"event":"aa62200af2d901ffe4675fb41b79cd7c174055d58329e00f25e4a6dfa685353b","seq":52520}
 {"t":1796046020,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"b76d579efca9d6048d6ffda6186bf2b54a4aa51e1bb228994eae86464c15d053","seq":52528}
+{"t":1796046627,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"d2405eef95cea30ed78200f0200acfd107c8c21d0f48e88af070b151450093c1","seq":52537}
