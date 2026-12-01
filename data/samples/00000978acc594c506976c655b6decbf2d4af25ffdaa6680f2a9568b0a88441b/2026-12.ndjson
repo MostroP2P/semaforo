@@ -8,3 +8,4 @@
 {"t":1796095192,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"1e6004b270aaf3749a1a19c410dd6fad48c510b0843234e24af025a6e03684a3","seq":53185}
 {"t":1796095799,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"1413ad31b104226c811ee5214715e88a24a3588bb3af16533c052950413d57ae","seq":53194}
 {"t":1796096405,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"d70215079d4124e89a349d6f25318841fa982770ed8ec656cf97f0303b4931de","seq":53202}
+{"t":1796097011,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"4b8a77ecadd1a874ea1f9ccc3a21fb9e387c66c87ca5d28a438758e4d4577523","seq":53210}
