@@ -2,3 +2,4 @@
 {"t":1796091555,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"3da895614bce4551ff586b391717a2545532d374b155da1bf4453bc5eaacc58a","seq":53137}
 {"t":1796092161,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"6fbea20b7288ef6518fd94c890188a271da359a3e7333b21c7ba8ec5578befda","seq":53145}
 {"t":1796092767,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"ec6913aff1f0086210d6bcf263c68921f22ccea4af1f6bbd121f8507248117b2","seq":53153}
+{"t":1796093374,"state":"yellow","status":"degraded","lag":1,"reasons":["relays"],"event":"91df1717a8e14f8c826ea3df1348b14529706b1849da01474a202d51637a5f97","seq":53161}
