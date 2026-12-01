@@ -1,2 +1,3 @@
 {"t":1796090948,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"1069342933ddd9d245861e363006a88eb99317bec3d78df4e22f871eb30936cc","seq":53341}
 {"t":1796091555,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"3f94d1f348dd5cdd1aa259dace0d26a9f7a65f67560b3771d01f2d68526e83ec","seq":53349}
+{"t":1796092161,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"aa62e545964ec3bc04ece18958352c1f04641a2bfdc16901582997d6699f7435","seq":53357}
