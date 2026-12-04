@@ -195,3 +195,4 @@
 {"t":1796422693,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"437439367df7274e403549f77d8195f1afee3fd331995d4eee706f9baf15947d","seq":57781}
 {"t":1796423300,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"dca76d40938e46c10c2ad55f6d3d81d3a84450bd3d1e4d830b401770238b1ddc","seq":57789}
 {"t":1796423906,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"e7ae9a2a5e84499934a422683464b78c3ef6ddc6ff6aae17fe208a8219f22503","seq":57797}
+{"t":1796424513,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"2410923f6d49056a5d7196e6d57b756247c8062dfb538867411c399718aa1deb","seq":57805}
