@@ -255,3 +255,4 @@
 {"t":1796472945,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"ce7d467dea6fa1819d5cc6a0da0098cdbc4094ae719939ce54ec2b98d8adf212","seq":58905}
 {"t":1796473553,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"f996b70ce475bee4ecd893e7426ecd1aebdd080041cda93bf1abab036487e02c","seq":58914}
 {"t":1796474160,"state":"yellow","status":"degraded","lag":-1,"reasons":["relays"],"event":"348280c31dd105479d00e43eb67354cd4c3f9e74360b5362fe25e3bf96ed3fe9","seq":58922}
+{"t":1796474766,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"0349a3b6608a207ad26ba01ed9bbbf2f0b2d45d662f26caad899e9dc250bb44e","seq":58930}
