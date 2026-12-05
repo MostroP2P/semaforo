@@ -240,3 +240,4 @@
 {"t":1796453060,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"bda7b6fa1a0b52856316b5a467074eba925db45dc68559bf452b0c539d43fccd","seq":57985}
 {"t":1796453670,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"6a2161e4d07aa6d8938b71ec0663e9ac2f25624ac7b9a0dffe40e1bd2f43e01f","seq":57993}
 {"t":1796454280,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"b5a134871de2dc62a031e94eba2ca2a56eb7286b0a4747b103999f00e0e6dd45","seq":58001}
+{"t":1796454890,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"14e4b6dfd10e411d4bda2c8ca392b429e10ddd189ff1e6637f3bfc8e64edab52","seq":58009}
