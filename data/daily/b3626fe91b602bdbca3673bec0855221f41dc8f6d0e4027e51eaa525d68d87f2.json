@@ -53,5 +53,5 @@
 {"day":"2026-12-06","until":1796601600,"green":0.7968,"yellow":0,"red":0,"none":0.2032,"worst":"green","incidents":[]},
 {"day":"2026-12-07","until":1796688000,"green":0.5446,"yellow":0,"red":0,"none":0.4554,"worst":"green","incidents":[]},
 {"day":"2026-12-08","until":1796774400,"green":0.5992,"yellow":0,"red":0,"none":0.4008,"worst":"green","incidents":[]},
-{"day":"2026-12-09","until":1796797166,"green":0.3948,"yellow":0,"red":0.0799,"none":0.5253,"worst":"grey","incidents":[{"from":1796795347,"to":1796797166,"state":"red","reason":"lnd_sync"}]}
+{"day":"2026-12-09","until":1796797772,"green":0.3845,"yellow":0,"red":0.1038,"none":0.5117,"worst":"grey","incidents":[{"from":1796795347,"to":1796797772,"state":"red","reason":"lnd_sync"}]}
 ]
