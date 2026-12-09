@@ -631,3 +631,4 @@
 {"t":1796850261,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"978154cf648aa1b987584f8f32e9c4f0100e24496acb2fdbf725827c082a21cc","seq":63285}
 {"t":1796850870,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"97ca1e436f7df0d2a11859498ca6a1d62a447030a56bf9a434d470fd7fddddbb","seq":63293}
 {"t":1796851477,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"082530a8400f24c1bf5ae3332566dc56ea728ae7261462828570ce056526aa82","seq":63301}
+{"t":1796852083,"state":"yellow","status":"degraded","lag":0,"reasons":["relays"],"event":"c3352cae2dbcbb8ad2a2c1c4931a9cab533df0b0a4106f82b86ec25eefa869a2","seq":63309}
