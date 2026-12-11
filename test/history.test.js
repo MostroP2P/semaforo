@@ -42,7 +42,7 @@ test('a file that is not a list of valid records is refused whole', () => {
   assert.equal(parseDaily([null]), null);
 });
 
-test('each shown day becomes a bar with its colour; days without a record are grey, no data', () => {
+test('each shown day becomes a bar with its colour; days without a record are grey, not sampled', () => {
   // Arrange
   const days = [record('2026-10-13', { worst: 'red', green: 0.5, red: 0.5 }), record('2026-10-14')];
 
@@ -51,7 +51,7 @@ test('each shown day becomes a bar with its colour; days without a record are gr
 
   // Assert
   assert.deepEqual(bars.map((b) => [b.day, b.state]), [['2026-10-12', 'grey'], ['2026-10-13', 'red'], ['2026-10-14', 'green']]);
-  assert.equal(bars[0].label, '2026-10-12 · no data');
+  assert.equal(bars[0].label, '2026-10-12 · not sampled');
   assert.equal(bars[1].label, '2026-10-13 · Down · Operational 12 h 0 min · Down 12 h 0 min');
 });
 
@@ -60,7 +60,7 @@ test("today's bar measures its times over the part of the day elapsed", () => {
 
   const { bars } = historyView({ t, days, daysShown: 1, minDayCoverage: COVERAGE, now: NOW });
 
-  assert.equal(bars[0].label, '2026-10-14 · Operational · Operational 6 h 0 min · no data 6 h 0 min');
+  assert.equal(bars[0].label, '2026-10-14 · Operational · Operational 6 h 0 min · not sampled 6 h 0 min');
 });
 
 test('a bar names its incidents with their reason and length', () => {
@@ -163,7 +163,7 @@ test("today's record judged hours ago counts the time since as no data, and goes
 
   // Assert
   assert.equal(bars[0].state, 'grey');
-  assert.equal(bars[0].label, '2026-10-14 · No data · Operational 4 h 0 min · no data 8 h 0 min');
+  assert.equal(bars[0].label, '2026-10-14 · Not sampled · Operational 4 h 0 min · not sampled 8 h 0 min');
   assert.equal(uptime, '100 % uptime');
 });
 
@@ -173,7 +173,7 @@ test("today's record judged recently keeps its colour while the day is still mos
   const { bars } = historyView({ t, days, daysShown: 1, minDayCoverage: COVERAGE, now: NOW });
 
   assert.equal(bars[0].state, 'green');
-  assert.equal(bars[0].label, '2026-10-14 · Operational · Operational 11 h 0 min · no data 1 h 0 min');
+  assert.equal(bars[0].label, '2026-10-14 · Operational · Operational 11 h 0 min · not sampled 1 h 0 min');
 });
 
 test('a past day whose record was never finalised is judged on the whole day, not the part it saw', () => {
@@ -182,7 +182,7 @@ test('a past day whose record was never finalised is judged on the whole day, no
   const { bars } = historyView({ t, days, daysShown: 2, minDayCoverage: COVERAGE, now: NOW });
 
   assert.equal(bars[0].state, 'grey');
-  assert.equal(bars[0].label, '2026-10-13 · No data · Operational 1 h 0 min · no data 23 h 0 min');
+  assert.equal(bars[0].label, '2026-10-13 · Not sampled · Operational 1 h 0 min · not sampled 23 h 0 min');
 });
 
 test('an outage across midnight is one incident in the list, not one fragment per day', () => {

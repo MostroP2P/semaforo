@@ -179,7 +179,9 @@ their own record. Options:
 
 Recommendation: start with **A**, keep the sample format close to what **B** would
 publish, and move to B once the health event is widely deployed. Gaps in sampling are
-shown as grey ("no data"), never filled in.
+shown as grey ("not sampled"), never filled in. A monitored instance that stops
+reporting is sampled red (`not_reporting`), so grey in the history only ever means the
+sampler stored nothing, and the page says so instead of a bare "no data".
 
 **How samples map to time.** Each sample stands for the time from its own timestamp to
 the next sample of the same instance, capped at `1.5 × sample_interval`. Time past that
@@ -332,7 +334,7 @@ also the page's logo. Below the banner, three counters: N green · N yellow · N
 Each instance row has 90 thin vertical bars, oldest on the left and today on the right,
 the usual layout of status pages. A day's colour is:
 
-1. **grey** ("no data") if the covered time (§ 3.5) is less than `min_day_coverage`
+1. **grey** ("not sampled") if the covered time (§ 3.5) is less than `min_day_coverage`
    (half) of the day. For today, still in progress, the threshold applies to the part of
    the day elapsed so far, not to the full 24 hours. This check comes first, so a nearly
    unsampled day is never red or green;
