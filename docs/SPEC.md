@@ -207,8 +207,10 @@ so a relay or Actions outage leaves a grey gap instead of recording every instan
 
 `reasons` lists what made the sample anything but green, so a rollup can still name the
 cause after the event itself is gone from the relays (they keep only the latest
-revision). Possible values: the name of each check whose state is `warn`, `fail` or
-`unknown`; `block_lag` when the cross-check reached `block_lag_red`;
+revision). Possible values: the name of each check whose state is `fail` or `unknown`;
+`<name>_warn` (for example `payouts_warn`) for each check whose state is `warn`, so the
+history can call a payout that waited a delay rather than a failure, the colour being
+the same; `block_lag` when the cross-check reached `block_lag_red`;
 `unverified` when the cross-check was unavailable (§ 3.3); `network_mismatch` when the
 reported `lnd_network` differs from the trusted one (§ 3.3); `reported_status` when the
 published `status` is `degraded` or `down` but no check the reader knows explains it
