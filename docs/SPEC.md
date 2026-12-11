@@ -484,9 +484,12 @@ before anything else, so a user can see what is happening without reading any de
   minute: an attempt reads `config.json` and the time of the last stored sample, and
   stores nothing until the whole `sample_interval_minutes` have passed, so a sample lands
   up to a minute after the interval, never before it. Each stored sample is rolled up and
-  pushed at once. The cron fires hourly,
-  off the hour, only to queue the next job; one job runs at a time, and the queued one
-  starts when the active one ends, so the loop carries on across jobs. Changing the
+  pushed at once. Each job queues its successor as it starts, with a `workflow_dispatch`
+  event; one job runs at a time, and the queued one starts when the active one ends, so
+  the loop carries on across jobs. The cron fires hourly, off the hour, only as the
+  fallback that restarts the chain if a dispatch is lost: in December 2026 it fired every
+  6 to 12 hours and queued nothing while a job was active, which left the history with a
+  gap of hours after every job. Changing the
   interval is therefore a `config.json` change only, as long as it is a multiple of 5
   minutes.
 - **Domain:** `status.mostro.network`, through a `CNAME` file in the published site and a
