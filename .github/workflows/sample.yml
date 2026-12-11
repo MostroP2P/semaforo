@@ -11,8 +11,10 @@ name: Sample
 # and queued nothing while a job was active, so the history had a gap of
 # hours after every job. The cron stays as the fallback that restarts the
 # chain if a dispatch is lost; its minute is off the hour, the busiest time.
-# To stop sampling, disable this workflow: a dispatched run never starts
-# while it is disabled.
+# To stop sampling, disable this workflow first, so no new run is queued,
+# then cancel its queued and running runs: disabling a workflow does not
+# cancel runs it already has, so a successor queued before it would still
+# start and sample.
 # Samples live on the `data` branch, which this workflow creates on its
 # first run; the page reads the daily records from that branch, so a push
 # here is all it takes for a new bar to show.
