@@ -128,6 +128,12 @@ export default {
     cashu_mint: 'Cashu mint failing',
     relays: 'Relays failing',
     database: 'Database failing',
+    // A check that only warns: words that never claim a failure.
+    lnd_sync_warn: 'LND catching up with the chain',
+    payouts_warn: 'Payout delayed',
+    cashu_mint_warn: 'Cashu mint partly reachable',
+    relays_warn: 'Some relays disconnected',
+    database_warn: 'Database warning',
     block_lag: 'Behind the chain',
     unverified: 'Not independently verified',
     network_mismatch: 'Unexpected network',

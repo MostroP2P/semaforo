@@ -72,6 +72,15 @@ test('a bar names its incidents with their reason and length', () => {
   assert.match(bars[0].label, /LND not synced 21 h 12 min$/);
 });
 
+test('a payout that only waited is named a delay, not a failure', () => {
+  const from = dayStart('2026-10-13') + 3600;
+  const days = [record('2026-10-13', { worst: 'yellow', green: 0.9, yellow: 0.1, incidents: [{ from, to: from + 2400, state: 'yellow', reason: 'payouts_warn' }] })];
+
+  const { bars } = historyView({ t, days, daysShown: 2, minDayCoverage: COVERAGE, now: NOW });
+
+  assert.match(bars[0].label, /Payout delayed 40 min$/);
+});
+
 test('the uptime is the time not red over the time with data, and grey time counts for nothing', () => {
   // Arrange: one day half red, one day fully green, one day with no data at all, one day half unsampled.
   const days = [

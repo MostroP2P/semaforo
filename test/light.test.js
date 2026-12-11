@@ -55,7 +55,20 @@ test('status degraded is yellow, with warn and unknown checks as reasons', () =>
   const result = light({ report: degraded });
 
   assert.equal(result.state, 'yellow');
-  assert.deepEqual(result.reasons, ['payouts', 'relays']);
+  assert.deepEqual(result.reasons, ['payouts_warn', 'relays']);
+});
+
+test('a check that only warns is told apart from one that fails, so the history never calls a delay a failure', () => {
+  const warning = report({ status: ['degraded'] }, { checks: checks({ lnd_sync: 'ok', payouts: 'warn', relays: 'ok', database: 'ok' }) });
+  const failing = report({ status: ['degraded'] }, { checks: checks({ lnd_sync: 'ok', payouts: 'fail', relays: 'ok', database: 'ok' }) });
+
+  const warned = light({ report: warning });
+  const failed = light({ report: failing });
+
+  assert.equal(warned.state, 'yellow');
+  assert.deepEqual(warned.reasons, ['payouts_warn']);
+  assert.equal(failed.state, 'yellow');
+  assert.deepEqual(failed.reasons, ['payouts']);
 });
 
 test('maintenance is yellow, labelled maintenance', () => {
@@ -148,7 +161,7 @@ test('reasons follow one fixed order, so every sample of the same state is the s
 
   const result = light({ report: report_, crossCheck: { ...atTip, lag: 9, networkMismatch: true } });
 
-  assert.deepEqual(result.reasons, ['lnd_sync', 'database', 'block_lag', 'network_mismatch', 'maintenance']);
+  assert.deepEqual(result.reasons, ['lnd_sync_warn', 'database', 'block_lag', 'network_mismatch', 'maintenance']);
   assert.deepEqual(result.labels, ['network_mismatch', 'maintenance']);
 });
 
