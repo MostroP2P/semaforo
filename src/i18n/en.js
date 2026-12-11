@@ -111,12 +111,14 @@ export default {
     today: 'today',
     uptime: (pct) => `${pct} uptime`,
     noHistory: 'No history yet',
-    noData: 'no data',
+    // Grey history is time the sampler stored nothing: a monitored Mostro
+    // that stops reporting is sampled red, so grey never speaks of the Mostro.
+    noData: 'not sampled',
     day: {
       green: 'Operational',
       yellow: 'Degraded',
       red: 'Down',
-      grey: 'No data',
+      grey: 'Not sampled',
     },
     bars: (days, uptime) => `Last ${days} days: ${uptime}`,
     incidents: 'Latest incidents',
