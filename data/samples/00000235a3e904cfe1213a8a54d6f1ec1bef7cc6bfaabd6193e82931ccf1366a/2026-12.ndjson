@@ -800,3 +800,4 @@
 {"t":1797091696,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"214fdb0deda04585767c77a61a3912a4af45aa75cf3fca93212684378aebf2e4","seq":67161}
 {"t":1797092313,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"b9a23accffdad95790ac647211552bd8960a8d07b775c4d4576b02b667c451a3","seq":67170}
 {"t":1797092930,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"25189953b44a03f7b25880c00af3b5515664f3be3bd4565f2f1cd298d71d4b57","seq":67178}
+{"t":1797093546,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"8c38549d2b67aa0fad0b1f3bc2ad23831a345e1fdaa9077351101c702402f892","seq":67186}
