@@ -56,5 +56,5 @@
 {"day":"2026-12-09","until":1796860800,"green":0.3768,"yellow":0.0984,"red":0,"none":0.5249,"worst":"grey","incidents":[{"from":1796850261,"to":1796858760,"state":"yellow","reason":"payouts"}]},
 {"day":"2026-12-10","until":1796947200,"green":0.3769,"yellow":0,"red":0,"none":0.6231,"worst":"grey","incidents":[]},
 {"day":"2026-12-11","until":1797033600,"green":0.3767,"yellow":0,"red":0,"none":0.6233,"worst":"grey","incidents":[]},
-{"day":"2026-12-12","until":1797086762,"green":0.4418,"yellow":0,"red":0,"none":0.5582,"worst":"grey","incidents":[]}
+{"day":"2026-12-12","until":1797087379,"green":0.4482,"yellow":0,"red":0,"none":0.5518,"worst":"grey","incidents":[]}
 ]
