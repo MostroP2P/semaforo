@@ -947,3 +947,4 @@
 {"t":1797181434,"state":"green","status":"ok","lag":0,"reasons":[],"event":"a7ac49366b47ae20873c63fcb427013c744efadb52cb79c1c3ca76aa0662388e","seq":67814}
 {"t":1797182040,"state":"green","status":"ok","lag":-1,"reasons":[],"event":"ae956eacd3c8798aa3d2794d0a873219defefc0a8c2a9b0f98e2e051da882c69","seq":67822}
 {"t":1797182648,"state":"red","status":null,"lag":null,"reasons":["not_reporting"],"event":null,"seq":null}
+{"t":1797183255,"state":"red","status":null,"lag":null,"reasons":["not_reporting"],"event":null,"seq":null}
