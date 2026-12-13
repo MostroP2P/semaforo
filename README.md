@@ -68,7 +68,7 @@ itself: close and reopen one to run CI.
 
 The 90-day bars, the uptime and the incident list come from a sampler, `scripts/sample.mjs`, that
 `.github/workflows/sample.yml` runs in a loop: one job at a time, each for
-`sampler_run_minutes`, trying once a minute. Each attempt reads the health events
+`sampler_run_minutes`, trying once a minute, and each queuing the next as it starts. Each attempt reads the health events
 from the relays with the same reader as the page, cross-checks them against the
 explorers and appends one sample per monitored instance to the `data` branch
 (`data/samples/<hex pubkey>/<year>-<month>.ndjson`), but only once

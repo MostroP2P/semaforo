@@ -179,7 +179,9 @@ their own record. Options:
 
 Recommendation: start with **A**, keep the sample format close to what **B** would
 publish, and move to B once the health event is widely deployed. Gaps in sampling are
-shown as grey ("no data"), never filled in.
+shown as grey ("not sampled"), never filled in. A monitored instance that stops
+reporting is sampled red (`not_reporting`), so grey in the history only ever means the
+sampler stored nothing, and the page says so instead of a bare "no data".
 
 **How samples map to time.** Each sample stands for the time from its own timestamp to
 the next sample of the same instance, capped at `1.5 × sample_interval`. Time past that
@@ -207,8 +209,10 @@ so a relay or Actions outage leaves a grey gap instead of recording every instan
 
 `reasons` lists what made the sample anything but green, so a rollup can still name the
 cause after the event itself is gone from the relays (they keep only the latest
-revision). Possible values: the name of each check whose state is `warn`, `fail` or
-`unknown`; `block_lag` when the cross-check reached `block_lag_red`;
+revision). Possible values: the name of each check whose state is `fail` or `unknown`;
+`<name>_warn` (for example `payouts_warn`) for each check whose state is `warn`, so the
+history can call a payout that waited a delay rather than a failure, the colour being
+the same; `block_lag` when the cross-check reached `block_lag_red`;
 `unverified` when the cross-check was unavailable (§ 3.3); `network_mismatch` when the
 reported `lnd_network` differs from the trusted one (§ 3.3); `reported_status` when the
 published `status` is `degraded` or `down` but no check the reader knows explains it
@@ -332,7 +336,7 @@ also the page's logo. Below the banner, three counters: N green · N yellow · N
 Each instance row has 90 thin vertical bars, oldest on the left and today on the right,
 the usual layout of status pages. A day's colour is:
 
-1. **grey** ("no data") if the covered time (§ 3.5) is less than `min_day_coverage`
+1. **grey** ("not sampled") if the covered time (§ 3.5) is less than `min_day_coverage`
    (half) of the day. For today, still in progress, the threshold applies to the part of
    the day elapsed so far, not to the full 24 hours. This check comes first, so a nearly
    unsampled day is never red or green;
@@ -484,9 +488,12 @@ before anything else, so a user can see what is happening without reading any de
   minute: an attempt reads `config.json` and the time of the last stored sample, and
   stores nothing until the whole `sample_interval_minutes` have passed, so a sample lands
   up to a minute after the interval, never before it. Each stored sample is rolled up and
-  pushed at once. The cron fires hourly,
-  off the hour, only to queue the next job; one job runs at a time, and the queued one
-  starts when the active one ends, so the loop carries on across jobs. Changing the
+  pushed at once. Each job queues its successor as it starts, with a `workflow_dispatch`
+  event; one job runs at a time, and the queued one starts when the active one ends, so
+  the loop carries on across jobs. The cron fires hourly, off the hour, only as the
+  fallback that restarts the chain if a dispatch is lost: in December 2026 it fired every
+  6 to 12 hours and queued nothing while a job was active, which left the history with a
+  gap of hours after every job. Changing the
   interval is therefore a `config.json` change only, as long as it is a multiple of 5
   minutes.
 - **Domain:** `status.mostro.network`, through a `CNAME` file in the published site and a

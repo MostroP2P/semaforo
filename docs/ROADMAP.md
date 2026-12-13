@@ -26,6 +26,7 @@ es/en, themes. No history bars yet.
 | 1.3 | Bars, uptime and incidents | The 90-day bars (30 on a phone), the uptime and the incident list on the page |
 | 1.4 | History from the data branch | The page reads the daily records from the `data` branch (`history_url`); the sampler no longer dispatches a deploy |
 | 1.5 | Continuous sampler | One long-running job at a time samples in a loop for `sampler_run_minutes`, so the cadence no longer depends on GitHub's cron |
+| 1.6 | Chained sampler | Each job queues its successor as it starts, so the history has no gap between jobs when the cron fires only a few times a day |
 
 ## Phase 2 · Nostr-native history
 

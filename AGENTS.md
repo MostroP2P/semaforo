@@ -50,8 +50,10 @@ workflow does not rely on it for cadence: each job samples in a loop for
 `sampler_run_minutes` (350 by default and at most: GitHub's six-hour limit, less the
 setup and the last pass), storing a sample once the whole `sample_interval_minutes` (10
 by default) have passed since the last stored one, never before, and
-pushing the `data` branch after each. The hourly cron only queues the next job, which
-waits for the active one; do not shorten the run to the sampling interval.
+pushing the `data` branch after each. Each job queues the next one as it starts, which
+waits for the active one; the hourly cron is only the fallback that restarts the chain.
+Do not shorten the run to the sampling interval, and do not rely on the cron alone: it
+has gone 12 hours without firing.
 
 Properties everything else serves. None is negotiable in a patch:
 

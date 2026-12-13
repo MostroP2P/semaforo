@@ -111,12 +111,14 @@ export default {
     today: 'today',
     uptime: (pct) => `${pct} uptime`,
     noHistory: 'No history yet',
-    noData: 'no data',
+    // Grey history is time the sampler stored nothing: a monitored Mostro
+    // that stops reporting is sampled red, so grey never speaks of the Mostro.
+    noData: 'not sampled',
     day: {
       green: 'Operational',
       yellow: 'Degraded',
       red: 'Down',
-      grey: 'No data',
+      grey: 'Not sampled',
     },
     bars: (days, uptime) => `Last ${days} days: ${uptime}`,
     incidents: 'Latest incidents',
@@ -128,6 +130,12 @@ export default {
     cashu_mint: 'Cashu mint failing',
     relays: 'Relays failing',
     database: 'Database failing',
+    // A check that only warns: words that never claim a failure.
+    lnd_sync_warn: 'LND catching up with the chain',
+    payouts_warn: 'Payout delayed',
+    cashu_mint_warn: 'Cashu mint partly reachable',
+    relays_warn: 'Some relays disconnected',
+    database_warn: 'Database warning',
     block_lag: 'Behind the chain',
     unverified: 'Not independently verified',
     network_mismatch: 'Unexpected network',

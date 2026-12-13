@@ -11,13 +11,23 @@ const STATUS_RANK = { ok: 0, degraded: 1, down: 2 };
 const COMPARED = ['explorer', 'peers'];
 
 /**
+ * The reason code of one check that is not ok: `<name>_warn` for a warning,
+ * the bare name for a failure or an unknown state. A payout that waited half
+ * an hour for an offline buyer is a warning, and the history must not call
+ * it a failure; the colour is the same either way.
+ */
+function checkReason({ name, state }) {
+  return state === 'warn' ? `${name}_warn` : name;
+}
+
+/**
  * The reasons a report is anything but green, in one fixed order so the
  * same state always gives the same list: the checks in protocol order,
  * then the cross-check, then what the status alone says.
  */
 function reasonsFor({ report, status, derived, lagRed, unverified, networkMismatch }) {
-  const failing = new Set(report.checks.filter((c) => c.state !== 'ok').map((c) => c.name));
-  const reasons = CHECK_NAMES.filter((name) => failing.has(name));
+  const notOk = new Map(report.checks.filter((c) => c.state !== 'ok').map((c) => [c.name, c]));
+  const reasons = CHECK_NAMES.filter((name) => notOk.has(name)).map((name) => checkReason(notOk.get(name)));
   if (lagRed) reasons.push('block_lag');
   if (unverified) reasons.push('unverified');
   if (networkMismatch) reasons.push('network_mismatch');

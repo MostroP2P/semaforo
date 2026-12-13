@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { pickLanguage, catalogue, LANGUAGES } from '../src/i18n.js';
 import en from '../src/i18n/en.js';
 import es from '../src/i18n/es.js';
+import { CHECK_NAMES } from '../src/reader.js';
 
 /** Every leaf of a catalogue, as [path, value]. */
 function leaves(object, prefix = '') {
@@ -33,6 +34,16 @@ test('the Spanish catalogue has exactly the keys of the English one, and the sam
   const esKeys = leaves(es).map(([path, value]) => [path, typeof value]);
 
   assert.deepEqual(esKeys, enKeys);
+});
+
+test('every check has words for warning as well as for failing, in both catalogues', () => {
+  for (const strings of [en, es]) {
+    for (const name of CHECK_NAMES) {
+      assert.equal(typeof strings.reason[name], 'string', name);
+      assert.equal(typeof strings.reason[`${name}_warn`], 'string', `${name}_warn`);
+      assert.notEqual(strings.reason[`${name}_warn`], strings.reason[name], name);
+    }
+  }
 });
 
 test('no string in either catalogue is blank', () => {
