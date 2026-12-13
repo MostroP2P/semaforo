@@ -926,3 +926,4 @@
 {"t":1797168558,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"7900724a840c6320977d3e6df4786813d3de3926ecbf61eb78264d394bc0097b","seq":67532}
 {"t":1797169171,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"29e48d63c00424bb5c0f8d712319c14bfa878e5f53b2909318fc4344f6352f89","seq":67540}
 {"t":1797169785,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"ce6771641fbef12b15632eac00d1f7df323085b3c058d907c1326966f4c7d080","seq":67548}
+{"t":1797170398,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"823ac9adc5435060db1fe6940c4c57ec9f918b4e8e0d6f639c6089371863bb85","seq":67556}
