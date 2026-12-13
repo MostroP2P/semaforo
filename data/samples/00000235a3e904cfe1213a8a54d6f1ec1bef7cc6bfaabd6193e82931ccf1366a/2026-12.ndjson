@@ -945,3 +945,4 @@
 {"t":1797180220,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"dbc5e89ccf360735076e28cba019d13f26ceec5d1a68257698156a9a4a031f53","seq":68344}
 {"t":1797180827,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"8fc0bb9f3db27f750f5940bb9281ef08ce77914ad4c55aa920a05167c9fff570","seq":68352}
 {"t":1797181434,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"2c78f027e7781e8811060f8dd3eafeaee9bd2d53031b4650a6c6899ff0548aac","seq":68361}
+{"t":1797182040,"state":"yellow","status":"degraded","lag":-1,"reasons":["relays_warn"],"event":"074d7a3c49cab4fa4a05395da9cf4f884e01bc6eb277d27a21285a3a502b916c","seq":68369}
