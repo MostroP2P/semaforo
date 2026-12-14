@@ -1015,3 +1015,4 @@
 {"t":1797222739,"state":"green","status":"ok","lag":0,"reasons":[],"event":"d48e5123d919573dc08eb4436c5503f11be43d7a156e3f80195ea5ccc05ffb13","seq":68800}
 {"t":1797223346,"state":"green","status":"ok","lag":0,"reasons":[],"event":"c01c69e8f3d2f009385c4e7829d9b54704f67977e7a09a0dc2994a37188169be","seq":68808}
 {"t":1797223953,"state":"green","status":"ok","lag":0,"reasons":[],"event":"1412350d341f2eb0757b583b50e697f3e329189c01d397b7d69404332f3c9bee","seq":68817}
+{"t":1797224560,"state":"green","status":"ok","lag":-1,"reasons":[],"event":"b22985f047f4224a1f252d9f3c3392f30c3a40a68d9c4afecc32358146610540","seq":68825}
