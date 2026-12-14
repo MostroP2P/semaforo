@@ -1111,3 +1111,4 @@
 {"t":1797281082,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"0c2214b807c2ff53e9566f810a12480b151d501bb1bb20423e9793f93cb44c7c","seq":69689}
 {"t":1797281690,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"0087a23f73688909fb32a51eb8a94d63bffed1cb848bad0f7f0c8b6e3c040c4a","seq":69697}
 {"t":1797282298,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"61498b10dd2d76ebc18d58e40ff0b3bc1902d469422e29d7859d216285b46fe4","seq":69705}
+{"t":1797282906,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"c3affd727b769aaa5b11389178664a02cc4feda9b909778945f345e3ea277819","seq":69714}
