@@ -1029,3 +1029,4 @@
 {"t":1797231243,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"731c13ab8f47b5df869589ff2044c7eae59930f59ebf17c63a92e819a5200ded","seq":69025}
 {"t":1797231850,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"3dc8c54a2a550b1a22184937e9b491769cebc650774a0d6c7a8762a3ec9bc5d8","seq":69033}
 {"t":1797232458,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"a94d9ea14e1c310f7abcf60e8fa25d6ae35f9a1ecda508b8dc9b9bcd81eab09a","seq":69041}
+{"t":1797233065,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"17572358f29bae3c2de7ad74105aadccf7230c06e3083e1551afbf386d4e722b","seq":69049}
