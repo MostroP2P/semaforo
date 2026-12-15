@@ -1229,3 +1229,4 @@
 {"t":1797353591,"state":"green","status":"ok","lag":0,"reasons":[],"event":"0c7738eeb18d88b0d1529b5c2ecbcec86d0d693d2f8ccd7d0928cff523381394","seq":70094}
 {"t":1797354198,"state":"green","status":"ok","lag":0,"reasons":[],"event":"95f2f1668cbd9d92a7dc4731bdf2e1ae76d33e342ab90dc81c3d740288d2bdeb","seq":70102}
 {"t":1797354807,"state":"red","status":null,"lag":null,"reasons":["not_reporting"],"event":null,"seq":null}
+{"t":1797355414,"state":"red","status":null,"lag":null,"reasons":["not_reporting"],"event":null,"seq":null}
