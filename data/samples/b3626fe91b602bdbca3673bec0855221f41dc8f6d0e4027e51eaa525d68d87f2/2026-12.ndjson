@@ -1223,3 +1223,4 @@
 {"t":1797349949,"state":"green","status":"ok","lag":0,"reasons":[],"event":"9f23a8cf0f7b1f11a0447fc1fa6a076f46af8fd57fccc8b807be5817084656be","seq":70498}
 {"t":1797350556,"state":"green","status":"ok","lag":0,"reasons":[],"event":"5662c7ed94327ef3916be04cd330b276e2324436eeb2d10a4bd21dc01c9831f1","seq":70506}
 {"t":1797351163,"state":"yellow","status":"degraded","lag":0,"reasons":["payouts"],"event":"d988f474951280c0b9fc078ac9e8fae93f7512ae45cdc5fa9d5c9bbd6e00844c","seq":70514}
+{"t":1797351771,"state":"yellow","status":"degraded","lag":0,"reasons":["payouts"],"event":"b24bd5727c1799669eddfc08c6a51f5dfc516695965a9f2a971d1ec5537228d1","seq":70523}
