@@ -1231,3 +1231,4 @@
 {"t":1797354807,"state":"red","status":null,"lag":null,"reasons":["not_reporting"],"event":null,"seq":null}
 {"t":1797355414,"state":"red","status":null,"lag":null,"reasons":["not_reporting"],"event":null,"seq":null}
 {"t":1797356021,"state":"red","status":null,"lag":null,"reasons":["not_reporting"],"event":null,"seq":null}
+{"t":1797356628,"state":"green","status":"ok","lag":0,"reasons":[],"event":"fadda41ed3373155e058a54b121143686787bc7f1a0e9d41a8ca78c0f02ff691","seq":70105}
