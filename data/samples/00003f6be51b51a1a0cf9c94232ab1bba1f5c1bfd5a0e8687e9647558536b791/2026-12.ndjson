@@ -1521,3 +1521,4 @@
 {"t":1797531732,"state":"yellow","status":"degraded","lag":0,"reasons":["payouts"],"event":"66a263930a303e5b5c381c721c5f66efa00d91ceb4e8fcd94d62aeb91f8ea1e6","seq":72443}
 {"t":1797532339,"state":"yellow","status":"degraded","lag":0,"reasons":["payouts"],"event":"622103215324e9865ac481656fd6d7fd2c55f58c137940de8366092a4c64bf83","seq":72451}
 {"t":1797532948,"state":"yellow","status":"degraded","lag":0,"reasons":["payouts"],"event":"d47e76cd148ae71dd568de44c22ebaadef9884c770087248e528132423e06de4","seq":72459}
+{"t":1797533556,"state":"yellow","status":"degraded","lag":0,"reasons":["payouts"],"event":"b02377c20c797f70809a01bb9f5519ebcc0da59f9c56bddeeb7ce4ec95b3f937","seq":72467}
