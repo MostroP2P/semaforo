@@ -1464,3 +1464,4 @@
 {"t":1797497088,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"2c03d4b1eb75ca317dfa413ae00e23f005aa794692331a409457fcd23ff0e46b","seq":72569}
 {"t":1797497695,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"7920b2b8b174c0fb43bdfd4ae49088e7db2fce026747c7e694fa6b9a76c6dd1e","seq":72577}
 {"t":1797498303,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"3740dfb933acc3627f2a1b21f6bc8694a1a4c8beeeef936c62cb66e4a4565331","seq":72585}
+{"t":1797498910,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"e8babed3097965ba4d45fe071d038ed63825a86f643b74cc098d69756f307ab6","seq":72594}
