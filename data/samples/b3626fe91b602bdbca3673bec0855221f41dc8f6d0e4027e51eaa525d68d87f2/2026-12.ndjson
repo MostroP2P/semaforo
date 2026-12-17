@@ -1489,3 +1489,4 @@
 {"t":1797512267,"state":"yellow","status":"degraded","lag":0,"reasons":["payouts_warn"],"event":"d675429cbe7c7c2328c7421da100e868a706012666fb0c0cc1e8d42fb6389733","seq":72665}
 {"t":1797512874,"state":"green","status":"ok","lag":0,"reasons":[],"event":"a8a423abb38750104375aaa6b11579e03419dbb26e2a4e55325508fb7b740133","seq":72676}
 {"t":1797513482,"state":"yellow","status":"degraded","lag":0,"reasons":["payouts_warn"],"event":"d1022af1e8a0b7fd958ded4d109fd2a29ecd396a3aa09a19903e70e8adc225d6","seq":72686}
+{"t":1797514089,"state":"yellow","status":"degraded","lag":0,"reasons":["payouts_warn"],"event":"20b68aa514c1fc3fe6b8b865b2241cbd12746ec22f20a36f942d0c9a27217e54","seq":72697}
