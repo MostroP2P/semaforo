@@ -1603,3 +1603,4 @@
 {"t":1797581767,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"06bf8fb8526bfab7ae7ec9b59e83053a28f849db089f47c17ad1d1e924d93dbd","seq":73702}
 {"t":1797582373,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"417d8afbc70c7d518bf314950289694db81d44ad8aeb73363aa7eb4df9fc9458","seq":73710}
 {"t":1797582981,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"2826127f7e61a9c13ecc2042189f41b75e8be92dc6897c6a9c158d4fcae6646c","seq":73718}
+{"t":1797583588,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"9291d8f6e674e5a96cefdc8e597d6b43f0ff194afb909696f55c6d713e920a90","seq":73727}
