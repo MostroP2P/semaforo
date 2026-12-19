@@ -1733,3 +1733,4 @@
 {"t":1797660809,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"cf3bb7cf60b4a5211f46324b51e08c3ca5818d2a7b487beca0fc2be4940dfc59","seq":74756}
 {"t":1797661417,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"03a620a77baae69556e4ab2763e8213f7e4e3e677ac2ef4811029c8292e181a7","seq":74764}
 {"t":1797662025,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"74c869b98b8243b183d005b0a047996ff39954938c33b82c181bb1bbdfd01c37","seq":74772}
+{"t":1797662633,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"ba67634e9c5cc0f55075667f1a5302646b94ce94022b047c5ec5b847184d6890","seq":74781}
