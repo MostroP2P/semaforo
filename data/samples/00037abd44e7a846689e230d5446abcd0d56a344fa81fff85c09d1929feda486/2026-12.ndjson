@@ -1954,3 +1954,4 @@
 {"t":1797795869,"state":"green","status":"ok","lag":0,"reasons":[],"event":"0bd12805da5a4d90f3a5475ef3a2ffb6e8b20cb2268a58947a6c3896b1a4c067","seq":76127}
 {"t":1797796475,"state":"green","status":"ok","lag":-1,"reasons":[],"event":"0726c095d85de5f339dd08d304c86f006b1c3909d0597b0887472d9f5b2bcb89","seq":76135}
 {"t":1797797082,"state":"yellow","status":"degraded","lag":0,"reasons":["payouts_warn"],"event":"0c19ecb4778eec1df3b413109ba33bb23dc67e1fe97a18d556a5a75e48eae9a5","seq":76144}
+{"t":1797797689,"state":"yellow","status":"degraded","lag":0,"reasons":["payouts_warn"],"event":"cb380e0a0546eda1f8f0a5d23780a5c67ec737fa5f4965cc4cdf9495b79e0a61","seq":76152}
