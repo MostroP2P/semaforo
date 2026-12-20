@@ -1929,3 +1929,4 @@
 {"t":1797780675,"state":"yellow","status":"degraded","lag":0,"reasons":["payouts"],"event":"75fbda0c22a3fe9c6c13e81afde56b1f640b097c49915e20c5e10164cc8e67d6","seq":75709}
 {"t":1797781282,"state":"yellow","status":"degraded","lag":0,"reasons":["payouts"],"event":"8f4a6e2142514f26dc154c9712f9954f831ff0b35ae08acb0656af3aa1cb7ac5","seq":75717}
 {"t":1797781889,"state":"yellow","status":"degraded","lag":0,"reasons":["payouts"],"event":"7d9b032de25a55b227c03c7650b6553e6f7a98d345319fcd999d1cf317d57966","seq":75725}
+{"t":1797782497,"state":"yellow","status":"degraded","lag":0,"reasons":["payouts"],"event":"638970c06400590c17b6ae0b3a5421dd0e96f545331cc7a67beb93f1d3c7879a","seq":75733}
