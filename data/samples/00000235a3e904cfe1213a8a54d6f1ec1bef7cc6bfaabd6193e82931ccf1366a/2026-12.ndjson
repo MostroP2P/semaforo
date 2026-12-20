@@ -1961,3 +1961,4 @@
 {"t":1797800117,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"e0b02323f61021965e6eaaeaa640eed8df7ea91c427b00183addacd143f39789","seq":76614}
 {"t":1797800729,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"488cdf03af9483046b63e7391061be81ce27486e380477f8efc66a5e6e772132","seq":76622}
 {"t":1797801336,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"aa55889ae673923020720b518ddcdcc325aef36afeca77c04af81ac3aec07fcc","seq":76630}
+{"t":1797801943,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"d89399e74b31004065c6e3d4a2bf53c9fff7462d65b36223c715a51b308085db","seq":76638}
