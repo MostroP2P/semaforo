@@ -1966,3 +1966,4 @@
 {"t":1797803157,"state":"yellow","status":"degraded","lag":0,"reasons":["payouts"],"event":"a7ca87b90362b1d98b915833c06744aad5c628391c4e5073b61095ccd11d3611","seq":76225}
 {"t":1797803764,"state":"yellow","status":"degraded","lag":0,"reasons":["payouts"],"event":"664fe5e399f45c439379bc8c52b56b936de593916731cff5cfc9b2015f43a2b7","seq":76233}
 {"t":1797804372,"state":"yellow","status":"degraded","lag":0,"reasons":["payouts"],"event":"0bd42779cfb9e007c238672a7b3600445ca24c7ee5918fd5a3e1a2cfa309b577","seq":76241}
+{"t":1797804978,"state":"yellow","status":"degraded","lag":0,"reasons":["payouts"],"event":"df198ce8cdd087065cfa7c35c778cc66827f362918cf110565f901002d33591e","seq":76249}
