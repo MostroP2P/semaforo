@@ -1963,3 +1963,4 @@
 {"t":1797801336,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"aa55889ae673923020720b518ddcdcc325aef36afeca77c04af81ac3aec07fcc","seq":76630}
 {"t":1797801943,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"d89399e74b31004065c6e3d4a2bf53c9fff7462d65b36223c715a51b308085db","seq":76638}
 {"t":1797802550,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"86e3515376fed536d2d24d8b11f1e1d0d9f173b5f1e958eec3e5623288cc3198","seq":76646}
+{"t":1797803157,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"469b8fc2c22f97804510dd2e9a17ff58518289e70c1b1e919ede4f458996462c","seq":76654}
