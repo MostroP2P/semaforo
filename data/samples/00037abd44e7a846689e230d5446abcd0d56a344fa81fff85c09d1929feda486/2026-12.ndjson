@@ -2121,3 +2121,4 @@
 {"t":1797897417,"state":"red","status":null,"lag":null,"reasons":["not_reporting"],"event":null,"seq":null}
 {"t":1797898024,"state":"red","status":null,"lag":null,"reasons":["not_reporting"],"event":null,"seq":null}
 {"t":1797898632,"state":"red","status":null,"lag":null,"reasons":["not_reporting"],"event":null,"seq":null}
+{"t":1797899240,"state":"red","status":"down","lag":null,"reasons":["lnd_sync","unverified"],"event":"dc19ed7fee0105aa39d3f24fd5549a95b7aa83a29b7329fd4358f38f30d73fa2","seq":77474}
