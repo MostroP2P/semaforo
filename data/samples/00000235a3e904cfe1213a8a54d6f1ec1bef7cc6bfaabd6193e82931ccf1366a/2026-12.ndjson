@@ -2768,3 +2768,4 @@
 {"t":1798292302,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"a51722305039612cd8844375ff375fc90207bc353a9bed74f90a302b6f7bfb4c","seq":83185}
 {"t":1798292909,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"720ee7f6d8310416df3e7957fcb0f8135bba6e70d9130506d207d4dfca981711","seq":83193}
 {"t":1798293517,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"70b99c2c9e0a26191e4d445affc020213917c60afd9d02a3ec6d751ccf38e42f","seq":83201}
+{"t":1798294124,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"66937ff7714edeb51d668ffed9e3b0b6f84a2a8c6c910723f6fe8c29d8c79303","seq":83210}
