@@ -2795,3 +2795,4 @@
 {"t":1798308712,"state":"green","status":"ok","lag":0,"reasons":[],"event":"04b699f48af72d0d031a606c8c944e62ccc38ba64e38dbedf046ebfcacaadf0d","seq":85466}
 {"t":1798309319,"state":"green","status":"ok","lag":0,"reasons":[],"event":"c7e3c3eaab0036cf5375a72b5fdb021c3a346ab735161b8a51ed408a81834ce2","seq":85474}
 {"t":1798309926,"state":"yellow","status":"degraded","lag":-1,"reasons":["lnd_sync_warn"],"event":"0af7d223a42cef1d10d6302fa651f9ce29d1ace18b384c01ec9d08570e475d6c","seq":85484}
+{"t":1798310534,"state":"green","status":"ok","lag":0,"reasons":[],"event":"4f1d549038aa7a7d01f409f768827b0e910fdbf1de8cfeb1780a388319e5bdd2","seq":85494}
