@@ -2728,3 +2728,4 @@
 {"t":1798267994,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"b4a0d02f6e7c026f5bc68733efbc2bb1552285ca789cf2752c23e35132e2dcf3","seq":82861}
 {"t":1798268604,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"e53648e7d94d1743ecb670e2c7e11634b63307677c86f00c950b6470afebc7c0","seq":82869}
 {"t":1798269213,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"9e854f578ff1ec2711b6fc82730e56207a21f5759b5e94fa81115b3f28f6c4ef","seq":82877}
+{"t":1798269820,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"876de35e9c9c93490c6d25ce2c137f77e27421d1fdf29f7d9fb845a5c5c888d0","seq":82886}
