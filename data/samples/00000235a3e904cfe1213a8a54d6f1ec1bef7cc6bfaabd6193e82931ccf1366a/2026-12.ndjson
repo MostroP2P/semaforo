@@ -3111,3 +3111,4 @@
 {"t":1798501812,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"68b495864477b320374ae45a200afe782a2e67a43685a24fa000bf97985759cb","seq":85991}
 {"t":1798502420,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"bf4720817119bf40e4d0a38a127e45f1411d10dadcaa0c8fa5e039be8c63beac","seq":85999}
 {"t":1798503027,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"444fcef01220936785c584ac2aefb899481508b69163c2ad6ca0c18739f60b0d","seq":86007}
+{"t":1798503635,"state":"yellow","status":"degraded","lag":0,"reasons":["relays_warn"],"event":"001bfd5a7c86b78f1e3f803733d4ecec0e95aa5144728a8d2e06fb2d4c336331","seq":86015}
