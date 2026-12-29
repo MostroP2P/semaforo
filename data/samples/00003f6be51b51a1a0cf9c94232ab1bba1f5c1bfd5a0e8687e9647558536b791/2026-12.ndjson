@@ -3140,3 +3140,4 @@
 {"t":1798519452,"state":"yellow","status":"degraded","lag":0,"reasons":["payouts"],"event":"e73aa00be17c1abeb947e14b6c6ba778efa1eda5033fe7a6c6e9c901c2086b17","seq":85630}
 {"t":1798520060,"state":"yellow","status":"degraded","lag":0,"reasons":["payouts"],"event":"c5b57168c162cca7df0d0ab6e65eba39c9cbdde99285d71ea73967bb57ae4542","seq":85638}
 {"t":1798520668,"state":"yellow","status":"degraded","lag":0,"reasons":["payouts"],"event":"c7131d01e04722ea19bfdfb01106c59fa570bea9a5531c0547d06a096fa360dd","seq":85646}
+{"t":1798521276,"state":"yellow","status":"degraded","lag":-1,"reasons":["payouts"],"event":"3f652192918d4d11083b8d1d577c537e3f52bfb9e20809515c25da208ac35b14","seq":85655}
