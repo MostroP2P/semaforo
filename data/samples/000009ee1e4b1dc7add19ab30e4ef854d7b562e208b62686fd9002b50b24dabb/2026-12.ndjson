@@ -3490,3 +3490,4 @@
 {"t":1798733159,"state":"green","status":"ok","lag":0,"reasons":[],"event":"a10cde1fa3a3a491db027731eb09857c8c0c8d14f27bc0856b2dbcb8e1a2eac0","seq":88832}
 {"t":1798733767,"state":"green","status":"ok","lag":0,"reasons":[],"event":"b7d29ba636bd98d242cd20e6e0b6c653bec11c65b82fcfe50256a11476708df2","seq":88840}
 {"t":1798734375,"state":"green","status":"ok","lag":0,"reasons":[],"event":"ad071b4aa31ca0e974834e66b303a96b55cdd59f7cc30546e76cff7822fa7f5a","seq":88848}
+{"t":1798734985,"state":"green","status":"ok","lag":-1,"reasons":[],"event":"8202ea88af2ec5e5e173006f553255343eadecbc90544100dd56889a35715f86","seq":88856}
