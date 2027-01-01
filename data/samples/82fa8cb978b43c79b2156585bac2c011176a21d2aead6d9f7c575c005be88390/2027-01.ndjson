@@ -67,3 +67,4 @@
 {"t":1798801973,"state":"green","status":"ok","lag":0,"reasons":[],"event":"3aac1570b17d732e88471b4b7bf7672d10ec484ca103a231bcca5b3773f27c79","seq":89802}
 {"t":1798802581,"state":"green","status":"ok","lag":0,"reasons":[],"event":"be0cafff374e2c7c5a3fd5d68483339c2328bd7044db2fbb274eb52c790af04e","seq":89810}
 {"t":1798803189,"state":"green","status":"ok","lag":0,"reasons":[],"event":"711e44c8dde06de4dadbe91e0c8c9ae7c2e67b90bedb67e52400f86b7dc659a4","seq":89818}
+{"t":1798803796,"state":"green","status":"ok","lag":-1,"reasons":[],"event":"b16ae905501bc8d8944674a5ca74a66da34233287ba04f2b512bea36bda6c24f","seq":89826}
