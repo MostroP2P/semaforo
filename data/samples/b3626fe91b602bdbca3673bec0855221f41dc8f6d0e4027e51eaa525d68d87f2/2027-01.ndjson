@@ -84,3 +84,4 @@
 {"t":1798812303,"state":"green","status":"ok","lag":0,"reasons":[],"event":"6f333ce35a04769bffefa9d80631df82c83d46e75334fbaa1a5e80440fae5254","seq":89529}
 {"t":1798812911,"state":"green","status":"ok","lag":0,"reasons":[],"event":"5d92713c50883e9bb6fe8abb2dbbc9b6356d8c629dbb97393804edc3b1709d4b","seq":89537}
 {"t":1798813518,"state":"green","status":"ok","lag":0,"reasons":[],"event":"d756af9da64fb75af8a4af05d39a9b38fba20daf255016a7f6983d25e9c17257","seq":89545}
+{"t":1798814126,"state":"green","status":"ok","lag":-1,"reasons":[],"event":"2a5396dafbc864f03be132b26acc2b229970d0cf77195e10768e6742861a15cd","seq":89553}
